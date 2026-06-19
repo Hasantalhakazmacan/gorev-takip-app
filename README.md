@@ -66,11 +66,11 @@ Projede görevler LocalStorage üzerinde saklanmaktadır. Bu sayede sayfa yenile
 
 ## Canlı Demo
 
-Netlify Linki:
+Netlify Linki:https://starlit-lolly-6f2d4a.netlify.app/
 
 ## GitHub Repository
 
-GitHub Linki:
+GitHub Linki:https://github.com/Hasantalhakazmacan/gorev-takip-app
 
 ## Proje Amacı
 
